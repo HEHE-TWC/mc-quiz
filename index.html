@@ -2358,10 +2358,10 @@ const QUESTIONS = [
     "id": "l6e-thyroid-axis",
     "stem": "Which sequence matches the thyroid feedback axis in Lecture 6?",
     "options": [
-      "TRH from hypothalamus → TSH from pituitary → T3/T4 from thyroid; rising T3/T4 suppress TRH/TSH",
-      "TSH from thyroid → TRH from pituitary → T3/T4 from hypothalamus with no negative feedback",
-      "T3/T4 from pituitary → TSH from thyroid → TRH from adrenal cortex as positive-only loop",
-      "Iodine alone stimulates TRH release while TSH inhibits all T3/T4 synthesis permanently"
+      "TRH from hypothalamus → TSH from pituitary → T3/T4 from thyroid; rising T3/T4 suppress TRH and TSH",
+      "TRH from pituitary → TSH from hypothalamus → T3/T4 from thyroid; rising T3/T4 raise TRH and TSH",
+      "TSH from hypothalamus → TRH from pituitary → T3/T4 from thyroid; rising T3/T4 suppress TRH release",
+      "TRH from hypothalamus → T3/T4 from pituitary → TSH from thyroid; rising TSH suppresses T3 and T4"
     ],
     "answer": 0,
     "explain": "TRH (hypothalamus) stimulates TSH (pituitary), which stimulates thyroid release of T3 and T4 (both need iodine). Rising thyroid hormone then negatively feedback-suppresses TRH and TSH.\nTRH（下丘腦）刺激 TSH（腦垂體），再刺激甲狀腺釋放 T3／T4（合成需要碘）。血中甲狀腺激素升高會負回饋抑制 TRH／TSH。",
@@ -2375,8 +2375,8 @@ const QUESTIONS = [
     "options": [
       "Hypo: bradycardia, weight gain, cold intolerance; Hyper: tachycardia, weight loss, heat intolerance",
       "Hypo: tachycardia, weight loss, heat intolerance; Hyper: bradycardia, weight gain, cold intolerance",
-      "Both show identical resting heart rate with only goitre distinguishing the two states",
-      "Hypo always presents with tremor and insomnia; Hyper always presents with dry skin and coma only"
+      "Hypo: tremor, insomnia and weight loss; Hyper: dry skin, fatigue and weight gain with bradycardia",
+      "Hypo: palpitations, heat intolerance and weight loss; Hyper: slurred speech, cold intolerance, weight gain"
     ],
     "answer": 0,
     "explain": "Hypothyroidism: weakness, dry skin, slow metabolism, bradycardia, weight gain, low temperature, cold intolerance. Hyperthyroidism: goitre, nervousness, tremor, tachycardia/palpitations, weight loss, heat intolerance.\n甲低：無力、皮膚乾、代謝慢、心跳慢、體重升、怕冷。甲亢：甲狀腺腫、緊張、震顫、心跳快／心悸、體重降、怕熱。",
@@ -2389,9 +2389,9 @@ const QUESTIONS = [
     "stem": "Which nursing point for levothyroxine matches Lecture 6?",
     "options": [
       "Take on an empty stomach in the morning; avoid calcium, iron, high fibre and grapefruit juice near the dose",
-      "Always take with a calcium-rich breakfast so absorption of T4 is maximised every day",
-      "Stop the drug as soon as hypothyroid symptoms disappear, then restart only if goitre returns",
-      "Give at bedtime with iron tablets because TSH monitoring is unnecessary after the first week"
+      "Take with a calcium-rich breakfast so T4 absorption is increased, and keep the dose time flexible",
+      "Stop levothyroxine once hypothyroid symptoms disappear, then restart if fatigue or weight gain returns",
+      "Take at bedtime with iron tablets; routine TSH checks are used for carbimazole rather than for T4"
     ],
     "answer": 0,
     "explain": "Start low and titrate with TSH/symptoms. Take on an empty stomach (≥30 min before food) in the morning at the same time daily. Avoid calcium/iron-rich foods or supplements, high-fibre foods and grapefruit juice (they impair absorption). Do not stop when symptoms settle; watch for hyperthyroid signs from over-replacement.\n低劑量開始，跟 TSH／症狀調劑量。朝早空腹（至少餐前 30 分鐘）定時服。避免鈣／鐵、高纖、西柚汁（影響吸收）。症狀消退亦唔好停；留意過量引起甲亢徵象。",
@@ -2404,9 +2404,9 @@ const QUESTIONS = [
     "stem": "Lecture 6 lists which options among treatments for hyperthyroidism?",
     "options": [
       "Thyroidectomy; antithyroid drugs (methimazole, carbimazole, PTU); radioactive iodine",
-      "Levothyroxine high-dose monotherapy as first-line for every Graves patient",
-      "Metformin plus acarbose to block thyroid hormone synthesis in the gland",
-      "Only lifelong iodine-rich supplements without surgery, drugs or radioiodine"
+      "Levothyroxine replacement; start at a high dose and stop once the resting pulse slows",
+      "Synthetic T4 plus calcium supplements, because low thyroid hormone is the usual cause",
+      "Carbimazole used as hormone replacement, with radioactive iodine reserved for hypothyroidism"
     ],
     "answer": 0,
     "explain": "Hyperthyroidism treatments in the lecture: surgical thyroidectomy; antithyroid medication (methimazole, carbimazole, PTU); radioactive iodine to kill/inactivate some hyperactive cells. Causes include Graves disease and nodules.\n講義治療：甲狀腺切除；抗甲狀腺藥（methimazole、carbimazole、PTU）；放射性碘殺死／滅活部分過旺細胞。成因包括 Graves、結節。",
@@ -2419,9 +2419,9 @@ const QUESTIONS = [
     "stem": "Which statement about carbimazole nursing considerations is correct?",
     "options": [
       "Full benefit often takes 2–3 months; unsuitable in pregnancy; overtreatment can cause hypothyroidism",
-      "Benefit appears within hours; preferred in pregnancy; overtreatment causes only hyperthyroidism",
-      "No TSH monitoring is needed once symptoms improve; stop immediately when tremor settles",
-      "It replaces T4 like levothyroxine and must be taken with calcium to raise absorption"
+      "Full benefit appears within a few days; preferred in pregnancy; overtreatment causes hyperthyroidism",
+      "Stop carbimazole when tremor settles; TSH checks are used for levothyroxine rather than carbimazole",
+      "Take on an empty stomach and avoid calcium, because carbimazole is given as thyroid hormone replacement"
     ],
     "answer": 0,
     "explain": "Monitor with blood (TSH) and symptoms. Overtreatment can cause hypothyroidism. Full benefits often take 2–3 months. Do not stop when hyperthyroid symptoms disappear. Not suitable in pregnancy (birth-defect risk).\n跟血結果（TSH）同症狀調劑量。抑制過多可致甲低。常需 2–3 個月先見完整效益。甲亢症狀消退亦唔好停。孕婦唔適合（先天缺陷風險）。",
@@ -2434,9 +2434,9 @@ const QUESTIONS = [
     "stem": "According to Lecture 6, tamoxifen is used in cancer care mainly because it:",
     "options": [
       "Acts as a SERM that occupies hormone receptors on breast cancer cells and blocks estrogen access for growth",
-      "Destroys all thyroid tissue the way radioactive iodine ablates hyperactive follicles",
-      "Stimulates pituitary TSH release to shrink every solid tumour regardless of receptor status",
-      "Is an insulin secretagogue reserved for type 1 diabetes during chemotherapy cycles only"
+      "Acts as synthetic T4 replacement, supplying thyroid hormone that breast cancer cells need in order to shrink",
+      "Stimulates estrogen receptors on breast cancer cells so that extra estrogen slows tumour growth",
+      "Blocks TSH receptors on the thyroid, which lowers estrogen made by the thyroid and starves the tumour"
     ],
     "answer": 0,
     "explain": "Hormones may be used as replacement, antineoplastics, or antihormones. Tamoxifen is a selective estrogen receptor modulator (SERM) that attaches to hormone receptors in breast cancer cells and prevents those cells from accessing the hormone they need to multiply.\n激素可用作替代、抗腫瘤或抗激素。Tamoxifen 係 SERM，黏住乳腺癌細胞激素受體，阻癌細胞攞雌激素增生。",
@@ -2449,9 +2449,9 @@ const QUESTIONS = [
     "stem": "Which statement about diabetes types in Lecture 6 is correct?",
     "options": [
       "Type 1: cannot produce insulin (lifelong injections); Type 2: insufficient insulin and/or insulin resistance",
-      "Type 1 is only insulin resistance; Type 2 never uses insulin even in pregnancy or breastfeeding",
-      "Both types always produce excess insulin, so oral secretagogues are first-line in type 1",
-      "Type 2 means the thyroid fails to make T4, while type 1 means complete cortisol deficiency"
+      "Type 1: insulin resistance with normal insulin output; Type 2: cannot produce insulin, lifelong injections",
+      "Type 1: too much insulin with low blood glucose; Type 2: thyroid failure that lowers insulin release",
+      "Type 2: absent beta-cell insulin, so sulfonylureas are first-line; Type 1: mainly insulin resistance"
     ],
     "answer": 0,
     "explain": "DM: deficiency of insulin (not enough made, or not used effectively). Type 1: body cannot produce insulin → lifelong insulin injections. Type 2: not enough insulin and/or insulin resistance. Insulin is also used short/long term in type 2 and in pregnancy/GDM/breastfeeding as listed.\n糖尿病＝胰島素不足（產不夠或用唔切）。Type 1：產唔到 → 終身注射。Type 2：產不夠及／或抗胰島素。Type 2／懷孕／GDM／哺乳亦可需要胰島素。",
@@ -2464,9 +2464,9 @@ const QUESTIONS = [
     "stem": "Which description best matches metformin (biguanide) in the lecture?",
     "options": [
       "Type 2 first-line (esp. obese); no insulin release; cuts hepatic glucose and insulin resistance",
-      "Closes beta-cell KATP channels to force insulin pulses; first-line therapy in type 1 diabetes",
-      "Slows brush-border carbohydrate digestion only; unsuitable as therapy when the patient is obese",
-      "Blocks renal SGLT2 so glucose is lost in urine; must be given 30 minutes before every meal"
+      "Closes beta-cell KATP channels to increase insulin release; preferred first-line in type 1 diabetes",
+      "Slows brush-border carbohydrate digestion and is taken with the first bite; less suited if obese",
+      "Blocks renal SGLT2 so glucose is lost in urine; given about 30 minutes before meals"
     ],
     "answer": 0,
     "explain": "Biguanides (metformin/Glucophage): type 2 first-line especially if obese. Do not promote insulin release from the pancreas. Reduce intestinal absorption and hepatic glucose production, and reduce insulin resistance; also can lower triglycerides and LDL.\nBiguanide（metformin）：type 2 一線（尤其肥胖）。唔促進胰島素釋放。減腸吸糖、減肝產糖、減胰島素阻抗；亦可降三酸甘油酯同 LDL。",
@@ -2478,10 +2478,10 @@ const QUESTIONS = [
     "id": "l6e-metformin-contrast",
     "stem": "Which metformin safety point matches Lecture 6 nursing considerations?",
     "options": [
-      "Give with meals; stop 24 h before contrast dye and restart 48 h later; caution in severe renal/hepatic impairment (lactic acidosis risk)",
-      "Give on an empty stomach only; continue through contrast studies; preferred in severe CKD to prevent hypoglycaemia",
-      "Never give with food; double the dose on dye-study days; lactic acidosis occurs only if insulin is co-administered",
-      "Stop permanently after any single diarrhoeal episode; contrast timing rules apply only to sulfonylureas"
+      "Give with meals; stop 24 h before contrast dye and restart 48 h later; caution if severe renal or hepatic impairment",
+      "Give on an empty stomach; continue through contrast studies; preferred in severe CKD to limit lactic acidosis",
+      "Give apart from food; double the dose on dye-study days; lactic acidosis is linked to sulfonylurea use",
+      "Stop after one diarrhoeal episode; contrast timing applies to sulfonylureas, which carry the lactic acidosis risk"
     ],
     "answer": 0,
     "explain": "Give with meals to reduce GI effects. Monitor glucose. Contraindicated in severe hepatic or renal impairment. Stop 24 hours before contrast/dye investigations and restart only 48 hours later to reduce lactic acidosis risk. Rare but serious: lactic acidosis, higher risk in CKD.\n跟餐減腸胃不適。監測血糖。嚴重肝／腎功能不全禁忌。造影前 24 小時停，48 小時後再開，減 lactic acidosis。罕見但嚴重：乳酸酸中毒（CKD 風險↑）。",
@@ -2494,9 +2494,9 @@ const QUESTIONS = [
     "stem": "How do sulfonylureas raise insulin secretion according to the lecture mechanism?",
     "options": [
       "Close ATP-sensitive K+ channels on beta cells → depolarisation → Ca2+ influx → insulin release",
-      "Open K+ channels on beta cells → hyperpolarisation → block Ca2+ entry → less insulin release",
-      "Block intestinal alpha-glucosidase so starch never becomes glucose after any meal",
-      "Inhibit DPP-4 in plasma so endogenous GLP-1 is destroyed within minutes of eating"
+      "Open ATP-sensitive K+ channels on beta cells → hyperpolarisation → less Ca2+ entry → less insulin",
+      "Block intestinal alpha-glucosidase, so carbohydrate digestion slows and postprandial glucose falls",
+      "Block DPP-4, so incretin hormones are broken down faster and insulin release after meals falls"
     ],
     "answer": 0,
     "explain": "Sulfonylureas bind and close ATP-sensitive K+ channels on pancreatic beta cells → K+ cannot exit → depolarisation → Ca2+ channels open → intracellular Ca2+ rises → insulin secretion increases. Examples: glibenclamide, gliclazide, glimepiride.\nSulfonylurea 關閉 β 細胞 ATP 敏感 K⁺ 通道 → 鉀出唔到 → 去極化 → 開 Ca²⁺ 通道 → 胞內鈣升 → 胰島素分泌↑。例：glibenclamide、gliclazide、glimepiride。",
@@ -2509,9 +2509,9 @@ const QUESTIONS = [
     "stem": "Which sulfonylurea counselling point is correct in Lecture 6?",
     "options": [
       "Give ~30 min before meals; watch hypoglycaemia; avoid in pregnancy/lactation and severe liver/kidney disease",
-      "Give only at bedtime without food; hypoglycaemia cannot occur because insulin release stays unchanged",
-      "Preferred throughout pregnancy; no need to carry carbohydrate because excess insulin never develops",
-      "Take with the first bite of starch only, like acarbose, and never check capillary blood glucose at home"
+      "Give at bedtime without a following meal; hypoglycaemia is uncommon because insulin release is unchanged",
+      "Preferred in pregnancy and lactation; carrying carbohydrate is unnecessary because insulin release falls",
+      "Take with the first bite of a meal, as for acarbose; routine glucose checks are less relevant for this class"
     ],
     "answer": 0,
     "explain": "Side effects: hypoglycaemia, GI distress, weight gain. Give 30 min before meals with a proper meal afterward; monitor glucose; carry simple carbs; contraindicated in severe hepatic/renal impairment and in pregnancy/lactation (crosses placenta).\n副作用：低血糖、腸胃不適、體重增加。餐前約 30 分鐘服並跟正餐；監測血糖；隨身帶簡單醣；嚴重肝／腎不全同孕婦／哺乳禁忌（可過胎盤）。",
@@ -2524,9 +2524,9 @@ const QUESTIONS = [
     "stem": "Which statement about acarbose (alpha-glucosidase inhibitor) is correct?",
     "options": [
       "Slows gut carbohydrate digestion; give with the first bite; mainly improves postprandial glucose",
-      "Closes beta-cell KATP channels and is taken 30 minutes before meals like a sulfonylurea",
-      "Blocks renal glucose reabsorption and is injected subcutaneously once weekly as monotherapy",
-      "Replaces lifelong insulin in type 1 diabetes because it stimulates large pancreatic insulin pulses"
+      "Closes beta-cell KATP channels and is taken about 30 minutes before meals, like a sulfonylurea",
+      "Blocks renal glucose reabsorption and is given as a subcutaneous injection apart from meals",
+      "Increases insulin release from beta cells and is used as the usual oral drug in type 1 diabetes"
     ],
     "answer": 0,
     "explain": "Acarbose slows carbohydrate digestion by inhibiting alpha-glucosidase on the intestinal border → slower glucose absorption → better postprandial control. Give at the start of meals (with the first bite). GI side effects: flatulence, diarrhoea.\nAcarbose 抑制腸刷狀緣 α-glucosidase → 醣消化變慢 → 降餐後血糖。同第一口食物一齊服。腸胃副作用：脹氣、腹瀉。",
@@ -2539,9 +2539,9 @@ const QUESTIONS = [
     "stem": "What is the main mechanism of DPP-4 inhibitors (e.g. sitagliptin) in the lecture?",
     "options": [
       "Block DPP-4 so incretins (GIP, GLP-1) are not degraded → more insulin and less glucagon after meals",
-      "Directly ablate thyroid follicles with ionising radiation stored inside each DPP-4 tablet",
-      "Permanently open SGLT2 channels so filtered glucose returns fully to the bloodstream",
-      "Act as long-acting exogenous insulin analogues with a flat 24-hour peakless profile"
+      "Block DPP-4 so incretins are broken down faster → less insulin and more glucagon after a meal",
+      "Mimic GLP-1 directly as injected agonists, and are taken with the first bite to slow starch digestion",
+      "Close beta-cell KATP channels, so insulin release rises even when no meal-related incretin is present"
     ],
     "answer": 0,
     "explain": "DPP-4 degrades incretins GIP and GLP-1. Inhibitors block DPP-4 so incretins persist; they stimulate insulin and inhibit glucagon after a meal → lower glucose. Examples: sitagliptin, linagliptin, vildagliptin, saxagliptin, alogliptin.\nDPP-4 會分解 incretin（GIP、GLP-1）。抑制劑阻 DPP-4，incretin 得以保留 → 餐後促胰島素、減胰高血糖素 → 降糖。例：sitagliptin 等。",
@@ -2553,10 +2553,10 @@ const QUESTIONS = [
     "id": "l6e-pio-sglt2",
     "stem": "Which pairing of oral class and lecture teaching is correct?",
     "options": [
-      "Pioglitazone: PPAR insulin-sensitiser (HF caution); SGLT2i: block proximal glucose/Na reuptake → urine glucose",
-      "Pioglitazone: closes beta-cell KATP channels; SGLT2 inhibitors: replace levothyroxine in hypothyroidism",
-      "Both classes: give with the first bite of starch and use as first-line monotherapy in type 1 diabetes",
-      "SGLT2 inhibitors: stimulate pancreatic insulin release; pioglitazone: blocks intestinal alpha-glucosidase only"
+      "Pioglitazone: PPAR insulin-sensitiser (heart-failure caution); SGLT2i: block proximal glucose and sodium reuptake",
+      "Pioglitazone: closes beta-cell KATP channels; SGLT2 inhibitors: slow intestinal carbohydrate digestion",
+      "Pioglitazone: blocks DPP-4 so incretins last longer; SGLT2 inhibitors: increase insulin release from beta cells",
+      "Pioglitazone: blocks renal glucose reabsorption; SGLT2 inhibitors: bind PPAR and raise insulin sensitivity"
     ],
     "answer": 0,
     "explain": "Thiazolidinediones (pioglitazone): increase insulin sensitivity in muscle/fat/liver via PPAR binding; SE include fluid retention/oedema/weight gain; caution in heart failure and renal/liver impairment. SGLT2 inhibitors block SGLT2 in the proximal tubule → glucose and Na lost in urine; also noted cardioprotective/nephroprotective benefits in the lecture.\nPioglitazone：經 PPAR 增胰島素敏感；水腫／體重增加；心衰及肝腎損害要小心。SGLT2 抑制劑：阻近曲小管再吸收糖同鈉 → 尿糖；講義亦提心腎保護益處。",
@@ -2569,9 +2569,9 @@ const QUESTIONS = [
     "stem": "Using the Lecture 6 insulin table, which row is correct?",
     "options": [
       "Rapid (e.g. Novorapid): onset ~15 min, peak ~1 h, duration 2–4 h, give right before a meal",
-      "Long-acting (e.g. Lantus): onset 15 min, sharp peak at 1 h, must be timed with every meal",
-      "Short-acting (e.g. Actrapid): onset 2–4 h, no peak, duration up to 24 h, never before meals",
-      "Intermediate (e.g. NPH): onset 15 min, peak 1 h, duration 2–4 h, given right before meals only"
+      "Long-acting (e.g. Lantus): onset ~15 min, peak ~1 h, duration 2–4 h, and it is timed with meals",
+      "Short-acting (e.g. Actrapid): onset 2–4 h, no peak, duration up to 24 h, no need to time with meals",
+      "Intermediate (e.g. NPH): onset ~15 min, peak ~1 h, duration 2–4 h, given right before meals"
     ],
     "answer": 0,
     "explain": "Rapid: 15 min / peak 1 h / 2–4 h (Novorapid; right before meal). Short: 30 min / 2–3 h / 3–6 h (Actrapid, Humulin R; 15–30 min before meal). Intermediate: 2–4 h / 4–12 h / 12–18 h (NPH, Protaphane). Long: ~2 h / no peak / up to 24 h (Lantus, Levemir; no need to time with meals).\n速效：15 分／高峰 1 小時／2–4 小時（餐前即打）。短效：30 分／2–3 小時／3–6 小時。中效：2–4／4–12／12–18 小時。長效：約 2 小時／無高峰／可達 24 小時（唔使跟餐）。",
@@ -2583,10 +2583,10 @@ const QUESTIONS = [
     "id": "l6e-insulin-nursing",
     "stem": "Which insulin nursing consideration matches the lecture?",
     "options": [
-      "Monitor glucose; carry simple carbohydrate for hypoglycaemia; rotate injection sites to prevent lipodystrophy",
-      "Inject the same skin site daily to build a stable absorption pad and never carry sugar",
-      "Hypoglycaemia cannot occur with any insulin type because long-acting agents have no peak",
-      "Mix all long-acting analogues with acarbose in one syringe before every main meal"
+      "Monitor glucose; carry simple carbohydrate for hypoglycaemia; rotate sites to limit lipodystrophy",
+      "Monitor glucose; keep using the same injection site; carry simple carbohydrate for hypoglycaemia",
+      "Rotate injection sites; hypoglycaemia is unlikely with long-acting insulin because it has no peak",
+      "Give long-acting insulin right before meals; site rotation is mainly needed for rapid-acting insulin"
     ],
     "answer": 0,
     "explain": "Insulin SE: hypoglycaemia; injection-site redness/pain/lipodystrophy. Nursing: give before meals (as appropriate for type); monitor glucose; carry simple carbs; rotate sites to prevent lipodystrophy.\n胰島素副作用：低血糖；注射部位紅／痛／脂肪萎縮。護理：按類型餐前給；監測血糖；隨身帶簡單醣；輪換注射部位防 lipodystrophy。",
@@ -2598,10 +2598,10 @@ const QUESTIONS = [
     "id": "l6e-glp1",
     "stem": "Which statement about GLP-1 receptor agonists matches Lecture 6?",
     "options": [
-      "Mimic GLP-1: ↑insulin, ↓hepatic glucose, slower gastric emptying, more satiety (e.g. semaglutide, liraglutide)",
-      "Oral biguanides that must replace insulin immediately in every newly diagnosed type 1 diabetes patient",
-      "Antithyroid tablets that block iodine organification inside the thyroid follicle as their only action",
-      "DPP-4 enzymes given intravenously to destroy incretin hormones within minutes after each meal"
+      "Mimic GLP-1: raise insulin, lower hepatic glucose, slow gastric emptying, increase satiety",
+      "Block DPP-4 so natural incretins last longer; they are oral tablets taken with or without food",
+      "Close beta-cell KATP channels and are used as oral first-line therapy in type 2 diabetes",
+      "Slow carbohydrate digestion at the brush border and are taken with the first bite of a meal"
     ],
     "answer": 0,
     "explain": "GLP-1 RAs mimic intestinal GLP-1: stimulate pancreatic insulin release, reduce hepatic glucose production, slow gastric emptying, and act on satiety centres. Examples: semaglutide, liraglutide, dulaglutide, tirzepatide. SE include GI effects; rare pancreatitis, gastroparesis, bowel obstruction.\nGLP-1 受體激動劑模仿腸泌 GLP-1：促胰島素、減肝產糖、減慢胃排空、增飽腹感。例：semaglutide、liraglutide、dulaglutide、tirzepatide。常見腸胃副作用；罕見胰炎、胃輕癱、腸阻塞。",
@@ -2610,28 +2610,13 @@ const QUESTIONS = [
     "topic": "ENDO"
   },
   {
-    "id": "l7-phenazopyridine",
-    "stem": "Which counselling point for phenazopyridine (urinary analgesic) matches Lecture 7?",
-    "options": [
-      "Urine may turn deep orange-red and stain; avoid in G6PD deficiency; take with food; skip contact lenses",
-      "It sterilises urine as a first-line antibiotic for cystitis and never changes the colour of urine",
-      "It is an osmotic diuretic given only IV for cerebral oedema and for selected cases of glaucoma",
-      "It replaces potassium-sparing diuretics and requires a high-potassium diet with every main meal"
-    ],
-    "answer": 0,
-    "explain": "Phenazopyridine locally anaesthetises urinary tract mucosa for burning/urgency discomfort. SE: deep orange-red urine; permanent orange-yellow staining of clothes/surfaces; headache, GI upset. Nursing: contraindicated in G6PD deficiency (haemolysis); warn about colour/staining; no contact lenses; take with meals.\nPhenazopyridine 對尿路上皮局部麻醉，紓緩燒灼／急尿。尿可呈深橙紅並染色；G6PD 缺乏忌用（溶血）；預告尿色／染色；唔好戴隱形眼鏡；跟餐。",
-    "source": "rewritten (notes)",
-    "mid": false,
-    "topic": "L7"
-  },
-  {
     "id": "l5-methylxanthine-overview",
     "stem": "In the respiratory overview update, methylxanthines are represented by which examples?",
     "options": [
-      "Theophylline (Nuelin) and aminophylline listed as bronchodilator methylxanthines",
-      "Montelukast and cromolyn listed as intravenous loop diuretics for acute pulmonary oedema",
-      "Ipratropium and tiotropium listed as oral leukotriene modifiers taken once weekly",
-      "Pseudoephedrine and oxymetazoline listed as long-acting inhaled corticosteroids only"
+      "Theophylline (Nuelin) and aminophylline, listed as methylxanthine bronchodilators",
+      "Montelukast and cromolyn, listed as the methylxanthine bronchodilators in the overview",
+      "Ipratropium and tiotropium, listed as methylxanthines rather than anticholinergics",
+      "Salbutamol and terbutaline, listed as methylxanthines rather than beta-2 agonists"
     ],
     "answer": 0,
     "explain": "The 20260923 respiratory overview lists methylxanthines such as theophylline (Nuelin) and aminophylline. Deep receptor mechanism detail is limited in the lecture, so recognise the class/examples. Do not confuse with leukotriene modifiers (montelukast) or mast-cell stabilisers (cromolyn).\n20260923 呼吸藥總覽列出 methylxanthines：theophylline (Nuelin)、aminophylline。深機制講義較少，先記類別／例子。唔好同 montelukast（白三烯）或 cromolyn（肥大細胞穩定劑）撈亂。",
@@ -2643,10 +2628,10 @@ const QUESTIONS = [
     "id": "l5-montelukast-cromolyn",
     "stem": "Which pair matches the respiratory overview classes correctly?",
     "options": [
-      "Montelukast: oral leukotriene modifier; Cromolyn: mast-cell stabiliser (MDI)",
-      "Montelukast: short-acting muscarinic antagonist inhaler; Cromolyn: systemic corticosteroid",
-      "Montelukast: mucolytic that cleaves mucus disulfide bonds; Cromolyn: opioid antitussive",
-      "Montelukast: intravenous aminophylline brand; Cromolyn: nasal alpha-1 agonist spray"
+      "Montelukast: oral leukotriene modifier; Cromolyn: mast-cell stabiliser given by inhaler",
+      "Montelukast: inhaled short-acting muscarinic antagonist; Cromolyn: oral leukotriene modifier",
+      "Montelukast: methylxanthine bronchodilator; Cromolyn: inhaled corticosteroid preventer",
+      "Montelukast: mast-cell stabiliser inhaler; Cromolyn: oral leukotriene modifier tablet"
     ],
     "answer": 0,
     "explain": "Overview table: leukotriene modifiers — montelukast (Singulair) PO; mast-cell stabilisers — cromolyn MDI. These are preventer-type listings distinct from SABA rescue and from methylxanthines.\n總覽：白三烯調節劑 — montelukast (Singulair) 口服；肥大細胞穩定劑 — cromolyn MDI。屬預防方向列表，有別於 SABA 急救同 methylxanthines。",
@@ -2655,19 +2640,34 @@ const QUESTIONS = [
     "topic": "L5"
   },
   {
-    "id": "l6-parkinson-levodopa",
-    "stem": "Why is levodopa used in Parkinson’s disease according to the CNS lecture?",
+    "id": "l7-osmotic-lax",
+    "stem": "Which statement about osmotic laxatives (lactulose, Klean prep) matches Lecture 7?",
     "options": [
-      "Dopamine itself cannot cross the blood–brain barrier; levodopa can, then converts to dopamine in neurones",
-      "Levodopa blocks peripheral muscarinic receptors only and never enters the central nervous system",
-      "Levodopa is a pure mu-opioid agonist used to reverse opioid-induced pinpoint pupils",
-      "Levodopa permanently destroys substantia nigra neurones to rebalance acetylcholine upward"
+      "Raise colon osmotic pressure and draw water in; increase fluids; caution with electrolyte imbalance, cardiac or renal disease",
+      "Lower stool surface tension so water enters the stool; example is docusate; extra fluid intake is not part of the advice",
+      "Absorb water and enlarge the fecal mass; take with one full glass; preferred when rapid complete evacuation is needed",
+      "Irritate bowel mucosa to speed peristalsis; oral onset about 6–12 hours; senna is usually taken at bedtime"
     ],
     "answer": 0,
-    "explain": "Parkinson’s: progressive CNS dopamine loss → relative ACh dominance. Drug aim: restore dopamine/ACh balance (dopaminergic agents and anticholinergics). Dopamine cannot cross the BBB; its precursor levodopa can, then converts to dopamine in neurones.\n柏金遜：CNS dopamine 漸失 → ACh 相對佔優。治療＝恢復 dopamine／ACh 平衡。Dopamine 本身過唔到血腦屏障；前驅物 levodopa 可以，入神經後轉成 dopamine。",
+    "explain": "Osmotic laxatives increase osmotic pressure in the colon and attract water into the colon, so stool is hydrated and softened. They may cause dehydration and electrolyte depletion. Increase fluid intake to prevent dehydration, and use with caution in electrolyte imbalance, cardiac disease, and renal disease. Onset is about 1–3 days, and diarrhoea may occur. Examples: lactulose, Klean prep. Docusate is a stool softener; psyllium is bulk-forming; bisacodyl and senna are stimulants.\n滲透性瀉藥升高結腸滲透壓，將水吸入結腸，令糞便濕潤變軟。可引致脫水同電解質流失。要多飲水防脫水；電解質失衡、心臟病、腎病要小心。約 1–3 日起效，可腹瀉。例子：lactulose、Klean prep。Docusate 係糞便軟化劑；psyllium 係膨脹性；bisacodyl、senna 係刺激性。",
     "source": "rewritten (notes)",
     "mid": false,
-    "topic": "L6"
+    "topic": "L7"
+  },
+  {
+    "id": "l7-stool-softener",
+    "stem": "Which description matches stool softeners/surfactants such as docusate in Lecture 7?",
+    "options": [
+      "Lower stool surface tension so water can enter the stool; onset about 1–3 days; diarrhoea may occur",
+      "Raise colon osmotic pressure and draw water inward; increase fluid intake; caution in cardiac or renal disease",
+      "Absorb water and enlarge the fecal mass to stimulate peristalsis; may cause fecal impaction if fluid is low",
+      "Irritate the bowel mucosa and increase smooth-muscle contraction; rectal onset is about 20 minutes"
+    ],
+    "answer": 0,
+    "explain": "Stool softeners/surfactants lower the surface tension of the stool so water can penetrate it. The stool becomes softer and looser and easier to pass. Example: docusate. Onset is about 1–3 days, and diarrhoea may occur. Osmotic laxatives attract water by raising colon osmotic pressure; bulk-forming agents enlarge the fecal mass; stimulants irritate the mucosa.\n糞便軟化劑／表面活性劑降低糞便表面張力，讓水滲入糞便，糞便變軟、較易排出。例子：docusate。約 1–3 日起效，可腹瀉。滲透性瀉藥靠升高結腸滲透壓吸水；膨脹性瀉藥增大糞塊；刺激性瀉藥刺激腸黏膜。",
+    "source": "rewritten (notes)",
+    "mid": false,
+    "topic": "L7"
   }
 ];
 
